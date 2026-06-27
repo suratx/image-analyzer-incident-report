@@ -1,0 +1,7 @@
+ultralytics>=8.4.0
+opencv-python>=4.9.0
+pytesseract>=0.3.10
+pillow>=10.0.0
+numpy>=1.26.0,<2.0
+inference-sdk>=1.1.0
+

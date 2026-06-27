@@ -1,0 +1,6 @@
+yolov8n.pt
+*.pt
+fire detection data pre*/
+__pycache__/
+*.pyc
+.DS_Store
